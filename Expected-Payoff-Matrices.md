@@ -28,8 +28,10 @@ We can store these pre-computed `V(A|B)` values here for the various games:
 |   | AC  | AD  | TfT | NTfT |
 |---| --- | --- | --- | ---  |
 |**AC**  | <sup>R</sup>&frasl;<sub>1-&#947;</sub>  | <sup>S</sup>&frasl;<sub>1-&#947;</sub>  | <sup>R</sup>&frasl;<sub>1-&#947;</sub> | ? |
-|**AD**  | <sup>T</sup>&frasl;<sub>1-&#947;</sub> | <sup>P</sup>&frasl;<sub>1-&#947;</sub> | T + <sup>&#947;P</sup>&frasl;<sub>1-&#947;</sub> | ? |
-|**TfT** | <sup>R</sup>&frasl;<sub>1-&#947;</sub>  | S + <sup>&#947;P</sup>&frasl;<sub>1-&#947;</sub> | <sup>R</sup>&frasl;<sub>1-&#947;</sub> | ? |
+|**AD**  | <sup>T</sup>&frasl;<sub>1-&#947;</sub> | <sup>P</sup>&frasl;<sub>1-&#947;</sub> | **T + <sup>&#947;P</sup>&frasl;<sub>1-&#947;</sub>** | ? |
+|**TfT** | <sup>R</sup>&frasl;<sub>1-&#947;</sub>  | **S + <sup>&#947;P</sup>&frasl;<sub>1-&#947;</sub>** | <sup>R</sup>&frasl;<sub>1-&#947;</sub> | ? |
 |**NTfT**| ?  | ?  | ? | ? |
+
+**Warning:** Values in bold indicate that I'm not certain if they are correct...
 
  >**Note:** This should be read where the row is the first player, and the column the second. So the entry on row `AC` and column `AD` should be intepreted as: `V(AC | AD)`
