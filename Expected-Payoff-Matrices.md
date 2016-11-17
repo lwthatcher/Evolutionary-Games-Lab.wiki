@@ -9,7 +9,7 @@ The formula for the long term discounted expected reward is:
 > V(A|B) = &#931;<sub>t=0</sub>[ &#947;<sup>t</sup> U<sub>1</sub>(A<sub>t</sub> | B<sub>t</sub>)]
 
 ## Games
-We can store these pre-computed `V(A|B)` values here for the various games.
+We can store these pre-computed `V(A|B)` values here for the various games:
 
 ### Prisoner's Dilemma
 #### Payoff Matrix
@@ -18,10 +18,18 @@ We can store these pre-computed `V(A|B)` values here for the various games.
 | **C** | (R, R) | (S, T) |
 | **CD** | (T, S) | (P, P) |
 
+> **Where:**
+ - R = 3
+ - T = 5
+ - S = 1
+ - P = 2
+
 #### Expected Payoff Matrix
 |   | AC  | AD  | TfT | NTfT |
 |---| --- | --- | --- | ---  |
-|**AC**  | ?  | ?  | ? | ? |
-|**AD**  | ?  | ?  | ? | ? |
-|**TfT** | ?  | ?  | ? | ? |
+|**AC**  | <sup>R</sup>&frasl;<sub>1-&#947;</sub>  | <sup>S</sup>&frasl;<sub>1-&#947;</sub>  | <sup>R</sup>&frasl;<sub>1-&#947;</sub> | ? |
+|**AD**  | <sup>T</sup>&frasl;<sub>1-&#947;</sub> | <sup>P</sup>&frasl;<sub>1-&#947;</sub> | T + <sup>&#947;P</sup>&frasl;<sub>1-&#947;</sub> | ? |
+|**TfT** | <sup>R</sup>&frasl;<sub>1-&#947;</sub>  | S + <sup>&#947;P</sup>&frasl;<sub>1-&#947;</sub> | <sup>R</sup>&frasl;<sub>1-&#947;</sub> | ? |
 |**NTfT**| ?  | ?  | ? | ? |
+
+ >**Note:** This should be read where the row is the first player, and the column the second. So the entry on row `AC` and column `AD` should be intepreted as: `V(AC | AD)`
