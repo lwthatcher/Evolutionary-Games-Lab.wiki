@@ -18,7 +18,7 @@ We can store these pre-computed `V(A|B)` values here for the various games:
 | **C** | (R, R) | (S, T) |
 | **CD** | (T, S) | (P, P) |
 
-> **Where:**
+**Where:**
  - R = 3
  - T = 5
  - S = 1
@@ -33,3 +33,18 @@ We can store these pre-computed `V(A|B)` values here for the various games:
 |**NTfT**| <sup>T</sup>&frasl;<sub>1-&#947;</sub>  | T + <sup>S&#947;</sup>&frasl;<sub>1-&#947;</sub>  | <u>T + P&#947; + S&#947;<sup>2</sup> + R&#947;<sup>3</sup></u><br/>1-&#947;<sup>4</sup> | <u>P + R&#947;</u><br/>1 - &#947;<sup>2</sup>|
 
  >**Note:** This should be read where the row is the first player, and the column the second. So the entry on row `AC` and column `AD` should be intepreted as: `V(AC | AD)`
+
+### Stag Hunt
+
+#### Payoff Matrix
+|   | C | D |
+|---|---|---|
+| **C** | (5, 5) | (1, 3) |
+| **CD** | (3, 1) | (3, 3) |
+
+**Note:** This expected payoff matrix for this could be thought of the same as for the [Prisoner's Dilemma](https://github.com/lwthatcher/Evolutionary-Games-Lab/wiki/Expected-Payoff-Matrices#expected-payoff-matrix) above, using the following values:
+
+ - R = 5
+ - T = 3
+ - S = 1
+ - P = 3
