@@ -27,9 +27,9 @@ We can store these pre-computed `V(A|B)` values here for the various games:
 #### Expected Payoff Matrix
 |   | AC  | AD  | TfT | NTfT |
 |---| --- | --- | --- | ---  |
-|**AC**  | <sup>R</sup>&frasl;<sub>1-&#947;</sub>  | <sup>S</sup>&frasl;<sub>1-&#947;</sub>  | <sup>R</sup>&frasl;<sub>1-&#947;</sub> | ? |
-|**AD**  | <sup>T</sup>&frasl;<sub>1-&#947;</sub> | <sup>P</sup>&frasl;<sub>1-&#947;</sub> | T + <sup>&#947;P</sup>&frasl;<sub>1-&#947;</sub> | ? |
-|**TfT** | <sup>R</sup>&frasl;<sub>1-&#947;</sub>  | S + <sup>&#947;P</sup>&frasl;<sub>1-&#947;</sub> | <sup>R</sup>&frasl;<sub>1-&#947;</sub> | <sup>S + P&#947; + T&#947;<sup>2</sup> + R&#947;<sup>3</sup></sup>&frasl;<sub>1-&#947;<sup>4</sup></sub> |
-|**NTfT**| ?  | ?  | ? | ? |
+|**AC**  | <sup>R</sup>&frasl;<sub>1-&#947;</sub>  | <sup>S</sup>&frasl;<sub>1-&#947;</sub>  | <sup>R</sup>&frasl;<sub>1-&#947;</sub> | <sup>S</sup>&frasl;<sub>1-&#947;</sub> |
+|**AD**  | <sup>T</sup>&frasl;<sub>1-&#947;</sub> | <sup>P</sup>&frasl;<sub>1-&#947;</sub> | T + <sup>&#947;P</sup>&frasl;<sub>1-&#947;</sub> | S + <sup>T&#947;</sup>&frasl;<sub>1-&#947;</sub> |
+|**TfT** | <sup>R</sup>&frasl;<sub>1-&#947;</sub>  | S + <sup>P&#947;</sup>&frasl;<sub>1-&#947;</sub> | <sup>R</sup>&frasl;<sub>1-&#947;</sub> | <u>S + P&#947; + T&#947;<sup>2</sup> + R&#947;<sup>3</sup></u><br/>1-&#947;<sup>4</sup> |
+|**NTfT**| <sup>T</sup>&frasl;<sub>1-&#947;</sub>  | T + <sup>S&#947;</sup>&frasl;<sub>1-&#947;</sub>  | ? | <u>P + R&#947;</u><br/>1 - &#947;<sup>2</sup>|
 
  >**Note:** This should be read where the row is the first player, and the column the second. So the entry on row `AC` and column `AD` should be intepreted as: `V(AC | AD)`
