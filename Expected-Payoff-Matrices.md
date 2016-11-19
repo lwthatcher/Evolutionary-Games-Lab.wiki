@@ -48,3 +48,18 @@ We can store these pre-computed `V(A|B)` values here for the various games:
  - T = 3
  - S = 1
  - P = 3
+
+#### Reformed Expected Payoff Matrix
+This is the same payoff matrix as above, but since `P == T` we've re-written it by swapping out all of the `P` elements with `T`.
+
+**Using:**
+ - R = 5
+ - T = 3
+ - S = 1
+
+|   | AC  | AD  | TfT | NTfT |
+|---| --- | --- | --- | ---  |
+|**AC**  | <sup>R</sup>&frasl;<sub>1-&#947;</sub>  | <sup>S</sup>&frasl;<sub>1-&#947;</sub>  | <sup>R</sup>&frasl;<sub>1-&#947;</sub> | <sup>S</sup>&frasl;<sub>1-&#947;</sub> |
+|**AD**  | <sup>T</sup>&frasl;<sub>1-&#947;</sub> | <sup>T</sup>&frasl;<sub>1-&#947;</sub> | T + <sup>&#947;T</sup>&frasl;<sub>1-&#947;</sub> | S + <sup>T&#947;</sup>&frasl;<sub>1-&#947;</sub> |
+|**TfT** | <sup>R</sup>&frasl;<sub>1-&#947;</sub>  | S + <sup>T&#947;</sup>&frasl;<sub>1-&#947;</sub> | <sup>R</sup>&frasl;<sub>1-&#947;</sub> | <u>S + T&#947; + T&#947;<sup>2</sup> + R&#947;<sup>3</sup></u><br/>1-&#947;<sup>4</sup> |
+|**NTfT**| <sup>T</sup>&frasl;<sub>1-&#947;</sub>  | T + <sup>S&#947;</sup>&frasl;<sub>1-&#947;</sub>  | <u>T + T&#947; + S&#947;<sup>2</sup> + R&#947;<sup>3</sup></u><br/>1-&#947;<sup>4</sup> | <u>T + R&#947;</u><br/>1 - &#947;<sup>2</sup>|
