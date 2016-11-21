@@ -77,7 +77,7 @@ This matrix also allows choice of gender, which can be thought of as having 8 di
 |   |(H) AC  |(H) AD  |(H) TfT |(H) NTfT |(W) AC  |(W) AD  |(W) TfT |(W) NTfT |
 |---| ------ | ------ | ------ | ------- | ------ | ------ | ------ | ------- |
 |**(H) AC**|  <sup>P</sup>&frasl;<sub>1-&#947;</sub> |  <sup>S</sup>&frasl;<sub>1-&#947;</sub> |  <sup>P</sup>&frasl;<sub>1-&#947;</sub> |  <sup>S</sup>&frasl;<sub>1-&#947;</sub> |  <sup>R</sup>&frasl;<sub>1-&#947;</sub> |  <sup>S</sup>&frasl;<sub>1-&#947;</sub> |  <sup>R</sup>&frasl;<sub>1-&#947;</sub> |  <sup>S</sup>&frasl;<sub>1-&#947;</sub> |
-|**(H) AD**|  <sup>P</sup>&frasl;<sub>1-&#947;</sub> |  <sup>R</sup>&frasl;<sub>1-&#947;</sub> |   P + <sup>&#947;R</sup>&frasl;<sub>1-&#947;</sub> |  |   |   |   |   |
+|**(H) AD**|  <sup>P</sup>&frasl;<sub>1-&#947;</sub> |  <sup>R</sup>&frasl;<sub>1-&#947;</sub> |   P + <sup>&#947;R</sup>&frasl;<sub>1-&#947;</sub> | R + <sup>&#947;P</sup>&frasl;<sub>1-&#947;</sub> | <sup>P</sup>&frasl;<sub>1-&#947;</sub> | <sup>T</sup>&frasl;<sub>1-&#947;</sub> | P + <sup>&#947;T</sup>&frasl;<sub>1-&#947;</sub> | T + <sup>&#947;P</sup>&frasl;<sub>1-&#947;</sub> |
 |**(H) TfT**|  <sup>P</sup>&frasl;<sub>1-&#947;</sub> |  |  |  |   |   |   |   |
 |**(H) NTfT**|  <sup>P</sup>&frasl;<sub>1-&#947;</sub> |  |  |  |   |   |   |   |
 |**(W) AC**|  <sup>T</sup>&frasl;<sub>1-&#947;</sub> |  |  |  |   |   |   |   |
