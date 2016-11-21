@@ -63,3 +63,17 @@ This is the same payoff matrix as above, but since `P == T` we've re-written it 
 |**AD**  | <sup>T</sup>&frasl;<sub>1-&#947;</sub> | <sup>T</sup>&frasl;<sub>1-&#947;</sub> | T + <sup>&#947;T</sup>&frasl;<sub>1-&#947;</sub> | S + <sup>T&#947;</sup>&frasl;<sub>1-&#947;</sub> |
 |**TfT** | <sup>R</sup>&frasl;<sub>1-&#947;</sub>  | S + <sup>T&#947;</sup>&frasl;<sub>1-&#947;</sub> | <sup>R</sup>&frasl;<sub>1-&#947;</sub> | <u>S + T&#947; + T&#947;<sup>2</sup> + R&#947;<sup>3</sup></u><br/>1-&#947;<sup>4</sup> |
 |**NTfT**| <sup>T</sup>&frasl;<sub>1-&#947;</sub>  | T + <sup>S&#947;</sup>&frasl;<sub>1-&#947;</sub>  | <u>T + T&#947; + S&#947;<sup>2</sup> + R&#947;<sup>3</sup></u><br/>1-&#947;<sup>4</sup> | <u>T + R&#947;</u><br/>1 - &#947;<sup>2</sup>|
+
+### Battle of the Sexes
+This matrix also allows choice of gender, which can be thought of as having 8 different strategies.
+
+**Where:**
+ - R = 3
+ - T = 5
+ - S = 1
+ - P = 2
+
+#### Battle of the Sexes Expected Payoff Matrix
+|   |(H) AC  |(H) AD  |(H) TfT |(H) NTfT |(W) AC  |(W) AD  |(W) TfT |(W) NTfT |
+|---| ------ | ------ | ------ | ------- | ------ | ------ | ------ | ------- |
+|**(H) AC**|  <sup>P</sup>&frasl;<sub>1-&#947;</sub> |  <sup>S</sup>&frasl;<sub>1-&#947;</sub> |  <sup>P</sup>&frasl;<sub>1-&#947;</sub> |  <sup>S</sup>&frasl;<sub>1-&#947;</sub> |  <sup>R</sup>&frasl;<sub>1-&#947;</sub> |  <sup>S</sup>&frasl;<sub>1-&#947;</sub> |  <sup>R</sup>&frasl;<sub>1-&#947;</sub> |  <sup>S</sup>&frasl;<sub>1-&#947;</sub> |
