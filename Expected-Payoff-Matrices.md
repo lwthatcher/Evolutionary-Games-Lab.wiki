@@ -62,7 +62,7 @@ This is the same payoff matrix as above, but since `P == T` we've re-written it 
 |**AC**  | <sup>R</sup>&frasl;<sub>1-&#947;</sub>  | <sup>S</sup>&frasl;<sub>1-&#947;</sub>  | <sup>R</sup>&frasl;<sub>1-&#947;</sub> | <sup>S</sup>&frasl;<sub>1-&#947;</sub> |
 |**AD**  | <sup>T</sup>&frasl;<sub>1-&#947;</sub> | <sup>T</sup>&frasl;<sub>1-&#947;</sub> | T + <sup>&#947;T</sup>&frasl;<sub>1-&#947;</sub> | S + <sup>T&#947;</sup>&frasl;<sub>1-&#947;</sub> |
 |**TfT** | <sup>R</sup>&frasl;<sub>1-&#947;</sub>  | S + <sup>T&#947;</sup>&frasl;<sub>1-&#947;</sub> | <sup>R</sup>&frasl;<sub>1-&#947;</sub> | <u>S + T&#947; + T&#947;<sup>2</sup> + R&#947;<sup>3</sup></u><br/>1-&#947;<sup>4</sup> |
-|**NTfT**| <sup>T</sup>&frasl;<sub>1-&#947;</sub>  | T + <sup>S&#947;</sup>&frasl;<sub>1-&#947;</sub>  | <u>T + T&#947; + S&#947;<sup>2</sup> + R&#947;<sup>3</sup></u><br/>1-&#947;<sup>4</sup> | <u>T + R&#947;</u><br/>1 - &#947;<sup>2</sup>|
+|**NTfT**| <sup>T</sup>&frasl;<sub>1-&#947;</sub>  | T + <sup>S&#947;</sup>&frasl;<sub>1-&#947;</sub>  | <u>T + T&#947; + S&#947;<sup>2</sup> + R&#947;<sup>3</sup></u><br/>1-&#947;<sup>4</sup> | <u>T + R&#947;</u><br/>1 - &#947;<sup>2</sup> |
 
 ### Battle of the Sexes
 This matrix also allows choice of gender, which can be thought of as having 8 different strategies.
@@ -79,7 +79,7 @@ This matrix also allows choice of gender, which can be thought of as having 8 di
 |**(H) AC**|  <sup>P</sup>&frasl;<sub>1-&#947;</sub> |  <sup>S</sup>&frasl;<sub>1-&#947;</sub> |  <sup>P</sup>&frasl;<sub>1-&#947;</sub> |  <sup>S</sup>&frasl;<sub>1-&#947;</sub> |  <sup>R</sup>&frasl;<sub>1-&#947;</sub> |  <sup>S</sup>&frasl;<sub>1-&#947;</sub> |  <sup>R</sup>&frasl;<sub>1-&#947;</sub> |  <sup>S</sup>&frasl;<sub>1-&#947;</sub> |
 |**(H) AD**|  <sup>P</sup>&frasl;<sub>1-&#947;</sub> |  <sup>R</sup>&frasl;<sub>1-&#947;</sub> |   P + <sup>&#947;R</sup>&frasl;<sub>1-&#947;</sub> | R + <sup>&#947;P</sup>&frasl;<sub>1-&#947;</sub> | <sup>P</sup>&frasl;<sub>1-&#947;</sub> | <sup>T</sup>&frasl;<sub>1-&#947;</sub> | P + <sup>&#947;T</sup>&frasl;<sub>1-&#947;</sub> | T + <sup>&#947;P</sup>&frasl;<sub>1-&#947;</sub> |
 |**(H) TfT**|  <sup>P</sup>&frasl;<sub>1-&#947;</sub> | S + <sup>&#947;R</sup>&frasl;<sub>1-&#947;</sub> | <sup>P</sup>&frasl;<sub>1-&#947;</sub> | <u>S + R&#947; + P&#947;<sup>2</sup> + P&#947;<sup>3</sup></u><br/>1-&#947;<sup>4</sup>  | <sup>R</sup>&frasl;<sub>1-&#947;</sub> |  S + <sup>&#947;T</sup>&frasl;<sub>1-&#947;</sub> | <sup>R</sup>&frasl;<sub>1-&#947;</sub> | <u>S + T&#947; + P&#947;<sup>2</sup> + R&#947;<sup>3</sup></u><br/>1-&#947;<sup>4</sup> |
-|**(H) NTfT**|  <sup>P</sup>&frasl;<sub>1-&#947;</sub> | R + <sup>&#947;S</sup>&frasl;<sub>1-&#947;</sub> |  |  |   |   |   |   |
+|**(H) NTfT**|  <sup>P</sup>&frasl;<sub>1-&#947;</sub> | R + <sup>&#947;S</sup>&frasl;<sub>1-&#947;</sub> | <u>P + R&#947; + S&#947;<sup>2</sup> + P&#947;<sup>3</sup></u><br/>1-&#947;<sup>4</sup> | <u>R + P&#947;</u><br/>1 - &#947;<sup>2</sup> | <sup>P</sup>&frasl;<sub>1-&#947;</sub> | T + <sup>&#947;S</sup>&frasl;<sub>1-&#947;</sub> | <u>P + T&#947; + S&#947;<sup>2</sup> + R&#947;<sup>3</sup></u><br/>1-&#947;<sup>4</sup> | <u>T + R&#947;</u><br/>1 - &#947;<sup>2</sup> |
 |**(W) AC**|  <sup>T</sup>&frasl;<sub>1-&#947;</sub> |  |  |  |   |   |   |   |
 |**(W) AD**|  <sup>S</sup>&frasl;<sub>1-&#947;</sub> |  |  |  |   |   |   |   |
 |**(W) TfT**|  <sup>T</sup>&frasl;<sub>1-&#947;</sub> |  |  |  |   |   |   |   |
